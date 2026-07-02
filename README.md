@@ -2,7 +2,7 @@
 
 #### Personal Pages:
 
-[<img src='https://cdn-icons-png.flaticon.com/512/174/174857.png' alt='linkedin' height='20'>](https://www.linkedin.com/in/rohit-eeca-1a9306413/)
+[<img src='https://cdn-icons-png.flaticon.com/512/174/174857.png' alt='linkedin' height='20'>](https://www.linkedin.com/in/eeca1/)
 
 
 #### Some statistics:
