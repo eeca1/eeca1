@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**eeca1/eeca1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Personal Pages:
 
-Here are some ideas to get you started:
+[<img src='https://cdn-icons-png.flaticon.com/512/174/174857.png' alt='linkedin' height='20'>](https://www.linkedin.com/in/rohit-eeca-1a9306413/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+#### Some statistics:
+![Profile Views](https://komarev.com/ghpvc/?username=eeca1&label=PROFILE+VIEWS)
+
+<div align="left">
+<a href="https://github-stats-extended.vercel.app/api?username=eeca1&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=TA's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed"><img src="https://github-stats-extended.vercel.app/api?username=eeca1&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=TA's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed"></a>
+</div>
+
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=eeca1&langs_count=4&theme=calm)
